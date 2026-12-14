@@ -132,6 +132,11 @@ main{padding-block:36px 48px;display:grid;gap:28px}
 .copy{margin-top:8px;background:transparent;border:2px solid var(--line);color:var(--ink);font-family:var(--f-body);font-weight:700;padding:6px 16px;border-radius:999px;cursor:pointer}
 .copy:hover{border-color:var(--sky)}
 .sw-how{font-size:.95rem;color:var(--muted)}
+.sw-wide{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;align-items:center}
+.sw-wide img{width:100%;height:auto;border-radius:16px;background:#fff}
+.sw-wide h2{font-size:1.6rem}
+.sw-wide p{margin-top:8px;max-width:40em}
+.sw-wide .btn{margin-top:18px}
 
 /* Calendar agenda */
 .cal-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:14px}
@@ -195,6 +200,8 @@ footer{background:var(--footer);border-top:1px solid rgba(255,255,255,.12);paddi
   .links .wrap{grid-template-columns:1fr 1fr}
 }
 @media (max-width:560px){
+  .sw-wide{grid-template-columns:1fr;text-align:center;gap:16px}
+  .sw-wide img{max-width:220px;margin:0 auto}
   .events,.committees,.links .wrap{grid-template-columns:1fr}
   .section{padding:24px}
   .card{padding:22px}
@@ -273,11 +280,6 @@ footer{background:var(--footer);border-top:1px solid rgba(255,255,255,.12);paddi
         </ul>
         <p class="note">The John Eliot School PTC is a 501(c)(3) nonprofit.</p>
       </div>
-      <div class="card center" id="spiritwear">
-        <h2>Spiritwear</h2>
-        <p>Show your Eliot pride with spirit shirts, outerwear, hats and accessories, plus a Needham collection.</p>
-        <a class="btn blue block" href="https://www.amerasport.com/ELIOT-SCHOOL/departments/2081/" target="_blank" rel="noopener">Shop spiritwear</a>
-      </div>
     </div>
 
     <div class="card" id="calendar">
@@ -295,6 +297,15 @@ footer{background:var(--footer);border-top:1px solid rgba(255,255,255,.12);paddi
         <li><div class="day"><b>7</b><span>Apr · Wed</span></div><div class="what"><span class="kind">Early release</span><strong>Dismissal at 12:15 pm</strong></div></li>
       </ul>
       <p class="note">School hours are 8:20 am to 2:45 pm. Early release days end at 12:15 pm.</p>
+    </div>
+  </div>
+
+  <div class="card sw-wide" id="spiritwear">
+    <img src="spiritwear-tiedye.png" alt="Two long-sleeve tie-dye shirts with ELIOT across the chest, one in navy and blue, one in bright rainbow colors" width="350" height="350">
+    <div>
+      <h2>Spiritwear</h2>
+      <p>Show your Eliot pride with spirit shirts, outerwear, hats and accessories, plus a Needham collection. New this year: long-sleeve tie-dye shirts in two colorways.</p>
+      <a class="btn blue" href="https://www.amerasport.com/ELIOT-SCHOOL/departments/2081/" target="_blank" rel="noopener">Shop spiritwear</a>
     </div>
   </div>
 
