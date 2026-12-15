@@ -34,7 +34,7 @@
   --chip:var(--pale);
   --chip-ink:var(--navy);
   --empower:var(--cream);
-  --hero:var(--butter);
+  --hero:#ffffff;
   --hi:var(--butter);
   --hi-ink:var(--navy);
   --footer:var(--navy);
@@ -95,10 +95,6 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hero .hand{margin-top:16px;font-size:1.35rem}
 .hero .addr{margin-top:14px;font-size:.95rem;color:var(--muted);font-weight:600}
 .hero-cta{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px}
-/* Yellow hero (light mode): keep the highlight and gold button visible */
-:root:not([data-theme="dark"]) .hero .hi{--hi:#ffffff}
-:root:not([data-theme="dark"]) .hero .btn:not(.blue){background:#ffffff}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .hero .hi{--hi:#F2C94C}:root:not([data-theme="light"]) .hero .btn:not(.blue){background:var(--gold)}}
 .mascot{position:relative;justify-self:center;width:260px;aspect-ratio:1;border-radius:50%;background:var(--pale);display:grid;place-items:center}
 .mascot img{width:56%;height:auto}
 .burst{overflow:visible;position:absolute;inset:-26px;width:calc(100% + 52px);height:calc(100% + 52px);stroke:var(--gold);stroke-width:2.6;stroke-linecap:round;fill:none}
